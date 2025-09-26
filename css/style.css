@@ -173,3 +173,31 @@ footer {
         margin-bottom: 20px;
     }
 }
+
+/* ... (kode CSS lainnya biarkan seperti semula) ... */
+
+.radio-group {
+    display: flex;
+    /* Membuat elemen di dalamnya (input & label) menjadi sebaris */
+    align-items: center;
+    /* Menjaga agar tombol radio dan teksnya sejajar secara vertikal */
+}
+
+.radio-group label {
+    margin-right: 15px;
+    /* Memberi jarak di sebelah kanan setiap label */
+    margin-left: 5px;
+    /* Memberi sedikit jarak antara tombol radio dan teksnya */
+}
+
+.form-group button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* ... (sisa kode CSS Anda) ... */
